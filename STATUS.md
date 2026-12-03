@@ -1,6 +1,6 @@
 # Data status
 
-- Last refresh: 2026-12-02T14:06:52+00:00
+- Last refresh: 2026-12-03T12:53:26+00:00
 - Games through: 2026-11-30 (2026 week 12)
 - Games: 1,603
 - Player game rows: 107,293
